@@ -17,6 +17,10 @@ How to install a C development environment and the ncurses headers depends on yo
 
 * `sudo apt install gcc libncursesw5-dev`
 
+### Fedora
+
+* `sudo dnf install ncurses-devel`
+
 ### Other platforms
 
 * Feel free to add instructions for other platforms if you have verified that they work on a fresh and clean installation.
