@@ -20,3 +20,4 @@ How to install a C development environment and the ncurses headers depends on yo
 ### Other platforms
 
 * Feel free to add instructions for other platforms if you have verified that they work on a fresh and clean installation.
+* You might also find the Cursive installation instructions helpful: https://github.com/gyscos/Cursive/wiki/Install-ncurses
